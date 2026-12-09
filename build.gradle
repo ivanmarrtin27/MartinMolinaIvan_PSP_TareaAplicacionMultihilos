@@ -1,0 +1,43 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    implementation 'com.github.JRJimenezReyes:entrada:1.0.3'
+    testImplementation platform('org.junit:junit-bom:6.0.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+application {
+    mainClass = 'ejercicio1.Principal'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+tasks.register('runEjercicio1', JavaExec) {
+    group = 'application'
+    description = 'Ejecuta ejercicio1.Principal'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'ejercicio1.Principal'
+    standardInput = System.in
+}
+
+tasks.register('runEjercicio2', JavaExec) {
+    group = 'application'
+    description = 'Ejecuta ejercicio2.Principal'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'ejercicio2.Principal'
+    standardInput = System.in
+}

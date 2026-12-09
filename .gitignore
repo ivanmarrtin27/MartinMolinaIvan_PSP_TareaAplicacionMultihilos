@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+out/
+bin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Cursor y transcripciones de agente
+.cursor/
+agent-transcripts/
+
+# Compilados y temporales
+*.class
+*.log
+*.tmp
+*~
+*.swp
+Thumbs.db
+.DS_Store
